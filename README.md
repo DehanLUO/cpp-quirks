@@ -5,3 +5,4 @@ A personal collection of surprising, subtle, or easily misunderstood behaviors i
 ---
 
 [Trigraphs](./trigraphs/trigraphs.md)
+[Encodings](./encodings/encodings.md)
